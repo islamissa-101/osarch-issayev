@@ -1,0 +1,102 @@
+===== #01 ===== 
+C:\lab07-cli-dojo
+===== #02 ===== 
+DESKTOP-FMRQHJ6
+desktop-fmrqhj6\isa
+===== #03 ===== 
+===== #03 ===== 
+backup
+logs
+old
+===== #04 ===== 
+dojo started
+ 2:18:14.10
+===== #05 ===== 
+C:\Windows\System32\PING.EXE
+===== #06 ===== 
+   IPv4 Address. . . . . . . . . . . : 192.168.34.135(Preferred) 
+   Default Gateway . . . . . . . . . : 192.168.34.2
+   DNS Servers . . . . . . . . . . . : 192.168.34.2
+   IPv4 Address. . . . . . . . . . . : 192.168.34.135(Preferred) 
+   Default Gateway . . . . . . . . . : 192.168.34.2
+   DNS Servers . . . . . . . . . . . : 192.168.34.2
+===== #07 ===== 
+===== #07 ===== 
+151
+===== #08 ===== 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+Notepad.exe                   5332 Console                    1     18,488 K
+Notepad.exe                   4796 Console                    1    102,328 K
+taskkill /pid 5332 /pid 4796 /f was run 
+INFO: No tasks are running which match the specified criteria.
+===== #09 ===== 
+ERROR disk quota exceeded for user1 
+ERROR disk quota exceeded for user2 
+ERROR disk quota exceeded for user3 
+ERROR disk quota exceeded for user4 
+ERROR disk quota exceeded for user5 
+ERROR disk quota exceeded for user6 
+ERROR disk quota exceeded for user7 
+===== #10 ===== 
+11
+===== #11 ===== 
+        1 file(s) copied.
+ Volume in drive C has no label.
+ Volume Serial Number is 90F7-E9E7
+
+ Directory of C:\dojo\logs
+
+11/28/2026  02:07 AM             1,071 app.log
+               1 File(s)          1,071 bytes
+
+ Directory of C:\dojo\backup
+
+11/28/2026  02:07 AM             1,071 app.log
+               1 File(s)          1,071 bytes
+               0 Dir(s)  43,689,582,592 bytes free
+===== #12 ===== 
+File Not Found
+===== #13 ===== 
+gateway OK 
+===== #14 ===== 
+===== #14 ===== 
+1:INFO user1 login ok 
+10:INFO user10 login ok 
+11:INFO user11 login ok 
+12:INFO user12 login ok 
+13:INFO user13 login ok 
+14:INFO user14 login ok 
+15:INFO user15 login ok 
+16:INFO user16 login ok 
+17:INFO user17 login ok 
+18:INFO user18 login ok 
+19:INFO user19 login ok 
+31:ERROR disk quota exceeded for user1 
+38:WARN slow response for user1 
+===== #15 ===== 
+95 aidos
+88 dana
+79 timur
+72 zarina
+61 bekzat
+===== #16 ===== 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+dwm.exe                       1064 Console                    1     81,308 K
+Memory Compression            1948 Services                   0     61,644 K
+svchost.exe                   2904 Services                   0     59,440 K
+MsMpEng.exe                   3264 Services                   0    214,568 K
+explorer.exe                  7036 Console                    1    259,228 K
+SearchHost.exe                7604 Console                    1    116,424 K
+StartMenuExperienceHost.e     7616 Console                    1    118,256 K
+Widgets.exe                   7812 Console                    1     67,336 K
+msedgewebview2.exe            8164 Console                    1    108,000 K
+msedgewebview2.exe            8736 Console                    1     73,288 K
+ShellExperienceHost.exe       9128 Console                    1     83,936 K
+WindowsTerminal.exe           3572 Console                    1     87,448 K
+OneDrive.exe                  8816 Console                    1     78,252 K
+OneDrive.Sync.Service.exe     2232 Console                    1     52,740 K
+SnippingTool.exe              4804 Console                    1     82,384 K

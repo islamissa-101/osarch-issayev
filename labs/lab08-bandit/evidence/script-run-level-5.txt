@@ -1,0 +1,19 @@
+$ ./scripts/bandit.sh 5
+bandit5@bandit.labs.overthewire.org's password: 
+Linux bandit 6.1.0-28-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.119-1 (2024-11-22) x86_64
+
+bandit5@bandit:~$ whoami
+bandit5
+bandit5@bandit:~$ pwd
+/home/bandit5
+bandit5@bandit:~$ ls -la
+total 24
+drwxr-xr-x  3 root    root    4096 Oct  5 06:19 .
+drwxr-xr-x 70 root    root    4096 Oct  5 06:20 ..
+-rw-r--r--  1 root    root     220 Mar 31  2024 .bash_logout
+-rw-r--r--  1 root    root    3771 Mar 31  2024 .bashrc
+drwxr-x--- 20 root    bandit5 4096 Oct  5 06:20 inhere
+-rw-r--r--  1 root    root     807 Mar 31  2024 .profile
+bandit5@bandit:~$ exit
+logout
+Connection to bandit.labs.overthewire.org closed.

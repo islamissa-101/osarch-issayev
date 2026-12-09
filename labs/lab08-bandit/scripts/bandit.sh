@@ -1,16 +1,13 @@
 #!/usr/bin/env bash
-set -euo pipefail
 
-if [ "$#" -ne 1 ]; then
-    echo "usage: $0 <level>" >&2
-    exit 1
+if [ "$#" -lt 1 ] || [ -z "$1" ]; then
+  echo "usage: $0 <level>" >&2
+  exit 1
 fi
 
-LEVEL="$1"
-
-if ! [[ "$LEVEL" =~ ^+$ ]]; then
-    echo "error: level must be a number, got '$LEVEL'" >&2
-    exit 1
+if [[ ! "$1" =~ ^[0-9]+$ ]]; then
+  echo "error: level must be a number, got '$1'" >&2
+  exit 1
 fi
 
-exec ssh "bandit${LEVEL}@bandit.labs.overthewire.org" -p 2220
+ssh "bandit${1}@bandit.labs.overthewire.org" -p 2220
